@@ -2,14 +2,6 @@ name: Update public election feed
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "23 * * * *"
-    - cron: "*/5 * 29 11 *"
-  push:
-    branches: [main]
-    paths:
-      - "scripts/**"
-      - ".github/workflows/update-feed.yml"
 
 permissions:
   contents: write
